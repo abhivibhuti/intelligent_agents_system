@@ -413,7 +413,3 @@ This project is created by MiniMax Agent as a demonstration of intelligent multi
 - The open-source community for various supporting libraries
 
 ---
-
-**Built with ❤️ by MiniMax Agent**
-
-*For questions, issues, or suggestions, please refer to the troubleshooting section or check the system logs for detailed error information.*
